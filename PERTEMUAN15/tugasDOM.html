@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Latihan DOM Lanjutan</title>
+  </head>
+  <body>
+    <h2 class="judul">Belajar DOM</h2>
+    <div id="container">
+      <p class="teks">Ini paragraf pertama.</p>
+      <p class="teks">Ini paragraf kedua.</p>
+      <p class="teks">Ini paragraf ketiga.</p>
+    </div>
+
+    <ul id="daftar-hewan">
+      <li>Kucing</li>
+      <li>Harimau</li>
+      <li>Gajah</li>
+    </ul>
+
+    <div id="kosong"></div>
+
+    <script>
+      // 1. Ubah isi h2 menjadi "DOM JavaScript Lanjutan"
+      let judul1 = document.querySelector(".judul")
+        judul1.textContent = "DOM JavaScript Lanjutan"
+
+
+      // 2. Ganti teks paragraf kedua menjadi "Paragraf ini telah diupdate"
+        let paragraf = document.getElementById ("container")
+        let isi = paragraf.getElementsByTagName ("p")
+        isi[1].textContent = "Paragraf ini telah di update"
+
+
+      // 3. Tambahkan elemen paragraf baru di dalam <div id="container"> dengan teks "Paragraf tambahan dari DOM"
+        let tambah = document.getElementById ("container")
+        let tambah1 = document.createElement ("p")
+        tambah1.textContent ="Paragraf tambahan dari DOM"
+        tambah.append (tambah1)
+
+
+      // 4. Hapus hewan terakhir dari daftar
+      let hapus = document.getElementById ("daftar-hewan")
+      let hapus1 = document.getElementsByTagName ("li")
+      hapus1[2].remove()
+
+
+      // 5. Tambahkan elemen <h3> baru di dalam <div id="kosong"> dengan teks "Elemen baru berhasil ditambahkan!"
+        let ase = document.getElementById ("kosong")
+        let asse = document.createElement ("h3")
+        asse.textContent = "elemen baru berhasil ditambahkan"
+        ase.append (asse)
+      // 6. Gunakan querySelectorAll untuk mengubah warna semua paragraf menjadi biru dan ukuran font menjadi 18px
+      let paragraf1 = document.querySelectorAll ("p")
+      paragraf1.forEach((p) => {
+        p.style.color = "blue"
+        p.style.fontSize ="18px"
+      });
+    </script>
+  </body>
+</html>

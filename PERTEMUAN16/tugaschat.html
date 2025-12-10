@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function chat(){
+            let pesan = document.querySelector("#teks").value
+             
+            document.querySelector ("#psn").innerHTML += pesan + "<br>";
+            document.querySelector ("#psn").pesan="";
+            document.querySelector ("#teks").value = ""
+            document.querySelector ("#teks").focus ()
+        }
+    </script>
+    <style>
+        div {
+            display: flex;
+            justify-content: left;
+            border: 1px solid black;
+            width: 500px;
+            height: 300px;
+            overflow: scroll;
+            
+        }
+    </style>
+</head>
+
+<body>
+    <div id="psn"> 
+
+    </div>
+    <label for="teks"></label>
+    <input type="text" id="teks">
+    <button type="submit" onclick="chat()">Kirim</button>
+</body>
+</html>

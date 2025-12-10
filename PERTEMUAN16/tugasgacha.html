@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function gacha() {
+            const colors = [
+          "beige",
+          "cyan",
+          "yellow",
+          "pink",
+          "green",
+          "blue",
+          "red",
+          "azure",
+          "gold",
+          "gray",
+          "purple",
+          "black",
+
+        ];
+        let warna = parseInt(Math.random() * colors.length)
+        let fiks = colors[warna]
+
+        document.body.style.backgroundColor = fiks
+
+        alert(`selamat kamu mendapatkan ${fiks}`)
+        }
+
+    
+        </script>
+        <style>
+            h3 {
+                font-size: 80px;
+            }
+            button{
+                width: 150px;
+                height: 80px;
+                font-size: 30px;
+            }
+
+        </style>
+</head>
+<body>
+<h3>Gacha Warna Mu</h3>
+<button type="button" onclick="gacha()">Acak</button>
+
+</body>
+</html>

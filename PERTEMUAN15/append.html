@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>belajar dom utnuk menghapus element</h1>
+
+    <p id="judul">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente corporis doloribus 
+        quibusdam in? Aliquid rerum ea sed assumenda! Neque suscipit aspernatur perspiciatis
+        accusantium tempora nostrum voluptas saepe omnis voluptate beatae.
+    </p>
+    <script>
+        // mmebuat element h1 dan p
+        let judul = document.createElement('h1')
+        let isi = document.createElement('p')
+
+        // mengisi konten elemen
+        judul.textContent = 'belajar DOM' ;
+        isi.textContent = 'menambahkan elemn dom'
+
+        // menambahkan element kedalam body
+        document.body.append('judul');
+        document.body.append(isi);
+
+        let h1 = document.getElementById('judul');
+        h1.remove()
+    </script>
+</body>
+</html>

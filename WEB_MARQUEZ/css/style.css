@@ -1,0 +1,281 @@
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background-color: #eeeeee;
+  font-family: "poppins", sans-serif;
+}
+
+header {
+  background-color: white;
+  height: 75px;
+  display: flex;
+  justify-content: space-between;
+  padding: 0px 20px;
+  padding-top: 30px;
+}
+
+header .left .logo {
+  color: #3a98b9;
+}
+
+header .right .user {
+  font-weight: bold;
+}
+
+nav {
+  background-color: #3a98b9;
+  text-align: right;
+  height: 50px;
+
+}
+
+nav ul {
+  vertical-align: middle;
+}
+
+nav li {
+  display: inline-block;
+  vertical-align: middle;
+  margin: 0 10px;
+  transition: background-color 0.4 ease ;
+}
+
+nav ul li:hover {
+  background-color: #0078aa;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  display: inline-block;
+  height: 50px;
+  line-height: 50px;
+  padding: 0 10px;
+}
+
+.comments {
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  margin: 10px;
+  padding: 50px;
+}
+
+.comments form fieldset {
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.form-control {
+  width: 350px;
+  height: 35px;
+  margin-bottom: 10px;
+}
+
+.form-control:focus {
+  background-color: #eeeeee;
+  outline-color: #0078aa;
+  transform:  scale(1.02);
+  transition: all 0.2s ease;
+}
+
+.form-desc {
+  width: 350px;
+}
+
+.form-desc:focus {
+  background-color: #eeeeee;
+  outline-color: #0078aa;
+  transform:  scale(1.02);
+  transition: all 0.2s ease;
+}
+
+.btn {
+  height: 40px;
+  width: 100px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: #3a98b9;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  transition: background-color 0.3 ease;
+}
+
+.btn-primary:hover {
+  background-color: #0078aa;
+}
+
+.float-end {
+  float: right;
+}
+
+main {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+main article {
+  margin: 20px 10px;
+  padding: 20px;
+  flex-basis: 72%;
+  background-color: #ffffff;
+  border-radius: 10px;
+}
+
+main article p {
+  margin: 10px 0px;
+}
+
+main aside {
+  flex-basis: 23%;
+  flex-grow: 1;
+}
+
+main aside .tag,
+main aside .news {
+  margin: 20px 10px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  flex-basis: 20%;
+}
+
+main aside .tag ul,
+main aside .news ol {
+  margin: 5px 30px;
+}
+
+main aside h3 {
+  margin-top: 20px;
+}
+
+footer {
+  background-color: white;
+  height: 50px;
+  line-height: 50px;
+  text-align: center;
+}
+@media screen and ( max-width: 768px) {
+    main article {
+        flex-basis: 100% ;
+    }
+
+    img {
+        max-width: 90%;
+        height: auto;
+    }    
+    main aside {
+        flex-basis: 100%;
+    }
+    main aside .tag,
+    main aside .news {
+        flex-basis: 45%;
+    }
+
+    .form-control {
+        width: 100%;
+    }
+    .form-desc {
+        width: 100%;
+    }
+    video {
+        display: block;
+        width: 40%;
+    }
+    audio {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 425px) {
+    main article{
+        flex-basis: 100%;
+    }
+    img {
+        max-width: 90%;
+        height: auto;
+    }
+    header .left .logo {
+        font-size: 20px;
+    }
+    header .right .user {
+        font-size: 14px;
+    }
+    nav {
+        height: auto;
+        text-align: center;
+    }
+    nav ul {
+        display: block;
+        margin: 0px;
+        padding: 0px;
+    }
+    nav li {
+        display: block;
+        margin: 5px 0px;
+    }
+    nav ul li:hover {
+        background-color: aqua;
+    }
+    main article {
+        margin: 10px 0px;
+        flex-basis: 100%;
+    }
+    img {
+        max-width: 90%;
+        height: auto;
+    }
+    main aside .tag,
+    main aside .news {
+        margin: 10px 0px;
+        flex-basis: 100%;
+    }
+    .form-control {
+        width: 100%;
+    }
+    .form-desc {
+        width: 100%;
+    }
+    .btn {
+        width: 100%;
+    }
+    video {
+        display: block;
+        width: 80%;
+    }
+    audio {
+        width: 100%;
+    }
+}
+
+@media screen and ( max-width : 375px){
+    header .left .logo {
+        font-size: 18px;
+    }
+    header .right .user {
+        font-size: 12px;
+    }
+    main aside .tag ,
+    main asie .news,
+    main article {
+        margin: 10px;
+    }
+    h1 {
+        font-size: 18px;
+    }
+    img {
+        max-width: 90%;
+        height: auto;
+    }
+}

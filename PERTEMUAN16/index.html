@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>event handler</title>
+    <script>
+        function penjumlahan(){
+            let strBil1 = document.querySelector("#bil_a").value;
+            let strBil2 = document.querySelector("#bil_b").value;
+
+            let bil1 = parseInt (strBil1);
+            let bil2 = parseInt (strBil2);
+ 
+            let bilHasil = bil1 + bil2 ;
+
+            document.querySelector("#hasil").innerHTML = bilHasil
+
+            // agar Input kosong setelah di klik tombol hitung
+            document.querySelector("#bil_a").value = "";
+            document.querySelector("#bil_b").value = "";
+
+            // agar setelah klik tombol hitung user langsung bisa mengisi lagi tanpa mengklik bilangan 1
+            document.querySelector("#bil_a").focus ();
+        }
+//  <!--------------------LATIHAN-------------------->
+function daftar(){
+    let inp_nama = document.querySelector("#nama").value;
+    let inp_tgal = document.querySelector("#tgal").value;
+    let inp_alamat = document.querySelector("#alamat").value;
+
+
+    document.querySelector("#output_nama").textContent = inp_nama;
+    document.querySelector("#output_tggal").textContent = inp_tgal;
+    document.querySelector("#output_alamat").textContent = inp_alamat
+}
+
+
+function ubahWarna(){
+    let bgColor = document.querySelector("#bg_color").value
+    let teksColor = document.querySelector("#teks_color").value
+
+    document.body.style.backgroundColor = bgColor
+    document.body.style.color = teksColor
+}
+    </script>
+</head>
+<body>
+    <h1>evnt hendler jawascript</h1>
+    <h3>kalkulatr penjumlhan</h3>
+    <label for="bil_a">Bilangan 1</label>
+    <input type="number" id="bil_a"/>
+    <br>
+    <label for="bil_b">Bilangan 2</label>
+    <input type="number" id="bil_b"/>
+    <br>
+    <button type="submit" onclick="penjumlahan()">hitung</button>
+    <br>
+    hasil penjumlhan : <span id="hasil"></span>
+
+    <!--------------------LATIHAN-------------------->
+    <h3>Form Pendaftaran</h3>
+    <form>
+        <label for="nama">Nama</label>
+        <input type="text" id="nama">
+        <br>
+        <label for="tgal">Tanggal lahir</label>
+        <input type="date" id="tgal">
+        <br>
+        <label for="alamat">Alamat</label>
+       <textarea name="alamat" id="alamat"></textarea> 
+       <br>
+       <label for="pndd">Pendidikan terakhir</label>
+        <select name="pndd" id="pndd">
+            <option value="sd" >SD</option>
+            <option value="smp" >SMP</option>
+            <option value="sma" >SMA</option>
+        </select>
+        <br>
+        <button type="button" onclick="daftar()">Daftar</button>
+        
+        <br>
+        <br>
+    </form>
+    <hr>
+    <table>
+        <tr align="left">
+                <th>Nama</th>
+                <td>:</td>
+                <td id="output_nama"></td></td>
+        </tr>
+        <tr align="left">
+            <th>Tanggal Lahir</th>
+            <td>:</td>
+            <td id="output_tggal"></td>
+        </tr>
+        <tr align="left">
+            <th>Alamat</th>
+            <td>:</td>
+            <td id="output_alamat"></td>
+        </tr>
+        <tr align="left">
+            <th>Pendidikan Terakhir</th>
+            <td>:</td>
+            <td id="output_penddikn"></td>
+        </tr>
+
+    </table>
+
+<hr>
+    <h3>Ubah warna</h3>
+    <label for="bg_color">warna latar :</label>
+    <input type="color" id="bg_color" onchange="ubahWarna()">
+    <br>
+    <label for="teks_color">warna teks :</label>
+    <input type="color" id="teks_color" onchange="ubahWarna()">
+    <br>
+
+    <h3>Menggunakan event listener jawascript</h3>
+    <h4 id="judul">belum diklik</h4>
+    <button id="tombol" >klik aku</button>
+
+    <select id="pnd">
+        <option value="sd" >SD</option>
+        <option value="smp" >SMP</option>
+        <option value="sma" >SMA</option>
+    </select>
+    <p>anda memilih : <span id="output"></span></p>
+
+
+    <button id="btn" style="position: absolute" >KALEMPONG</button>
+    <script>
+        let judul = document.querySelector("#judul")
+        let tombol = document.querySelector("#tombol")
+
+        let Pendidikan = document.querySelector ("#pnd")
+        let output = document.querySelector("#output")
+
+        let button = document.querySelector("#btn")
+
+        // menambahkan event handler dari jawa skrip
+        tombol.addEventListener("click", function () {
+            judul.textContent = "tombol sudah aktif"
+        })
+    Pendidikan.addEventListener("click", function () {
+            output.textContent = pnd.value.toUpperCase()
+        })
+
+
+        button.addEventListener("mouseover",function (){
+            let x = Math.random() * (window.innerWidth - 100);
+            let y = Math.random() * (window.innerHeight - 50);
+
+            button.style.left = x + "px";
+            button.style.top = y + "px";
+        })
+    </script>
+</body> 
+</html>

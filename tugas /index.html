@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bilhaven</title>
+
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+        <link href="bootstrap/css/bootstrap.min.css" 
+    rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<style>
+    html, body {
+      scroll-behavior: smooth;
+    }
+    nav .navbar-nav .nav-link {
+      margin-right: 10px;
+    }
+    video {
+      object-fit: cover;
+    }
+    .landing-text {
+      background-color: rgba(0, 0, 0, 0.4);
+      padding: 20px;
+      border-radius: 15px;
+    }
+    .card:hover {
+      transform: scale(1.02);
+      transition: 0.3s;
+    }
+@media (max-width: 425px) {
+  .navbar-brand {
+    font-size: 1.3rem !important;
+  }
+  .nav-link {
+    font-size: 0.9rem !important;
+    padding: 0.4rem 0.3rem !important;
+  }
+  .landing-text {
+    padding: 10px !important;
+  }
+  .landing-text p.fs-1 {
+    font-size: 1.2rem !important;
+  }
+  .landing-text p.fs-3 {
+    font-size: 0.9rem !important;
+  }
+  .landing-text .btn {
+    font-size: 0.8rem !important;
+    padding: 0.4rem 0.8rem !important;
+  }
+  marquee {
+    display: none !important;
+  }
+  .card-body h4 {
+    font-size: 1rem !important;
+  }
+  .card-body p {
+    font-size: 0.85rem !important;
+  }
+  .card-title {
+    font-size: 0.95rem !important;
+  }
+  .card-text, .list-unstyled li {
+    font-size: 0.8rem !important;
+  }
+  .card img {
+    width: 100% !important;
+    height: auto !important;
+  }
+  footer h5, footer h3, footer h6 {
+    font-size: 0.85rem !important;
+  }
+  footer .btn {
+    font-size: 0.75rem !important;
+    padding: 0.3rem 0.6rem !important;
+  }
+}
+
+</style>
+
+</head>
+<body>
+
+  <!-- nav bar -->
+    <nav class="navbar navbar-expand-lg bg-primary" id="ld">
+  <div class="container-fluid">
+  <i class="fa-solid fa-hotel text-white fs-3 me-3 ms-4"></i>
+
+    <a class="navbar-brand fw-bold fs-3 text-white" href="#"> Bilhaven</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav">
+        <a class="nav-link active text-white fw-bold fs-4" aria-current="page" href="#ld">| Home | </a>
+        <a class="nav-link text-white fw-bold fs-4" href="#kmr">Kamar</a>
+        <a class="nav-link text-white fw-bold fs-4" href="#rvw"> | Riview |</a>
+
+        <!-- marque -->
+        <div class="position-absolute end-0 me-3" style="width: 300px; top: 50%; transform: translateY(-50%);">
+        <marquee behavior="scroll" direction="left" scrollamount="5" class="text-white fw-bold" style="width: 250px;">
+        <i class="fas fa-crown"></i> Nikmati Pengalaman Mewah di Bilhaven <i class="fas fa-gem"></i>&nbsp;&nbsp;&nbsp;&nbsp;
+        <i class="fas fa-bell"></i> Promo Akhir Tahun! Diskon 30%! <i class="fas fa-gift"></i>
+        </marquee>
+    </div>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- landing page -->
+<div class="position-relative text-center vh-100 overflow-hidden" >
+  <video src="vid/202510301421.mp4" 
+         class="w-100 h-100 position-absolute top-0 start-0 object-fit-cover"
+         muted autoplay loop ></video>
+
+  <div class="position-absolute top-50 start-50 translate-middle">
+    <p class="fs-1 text-white fw-bold">Selamat Datang Di Bilhaven</p>
+    <hr class="mb-2">
+    <p class="fs-3 text-white">Rasakan kemewahan dan ketenangan di setiap momen menginap.
+  Suasana eksklusif untuk pengalaman tak terlupakan.</p>
+    <a href="#kmr" class="btn btn-primary btn-lg w-auto px-4 py-2 fw-bold">Cek Kamar</a>
+    <a href="book.html" class="btn btn-lg w-auto px-4 py-2 m-2 text-white fw-bold" style="background-color: rgba(168, 242, 255, 0.589);
+    backdrop-filter: blur(5px);">Booking Sekarang</a>
+  </div>
+</div>
+
+<!-- Kenapa pilih kami? -->
+<div class="container my-5 text-center" >
+  <h2 class="fw-bold mb-4" >Mengapa Harus Menginap di Bilhaven?</h2>
+  <hr class="mb-4">
+  <div class="row justify-content-center g-4">
+    <div class="col-md-4">
+      <div class="card h-100" data-aos="fade-up" data-aos-duration="1000">
+        <div class="card-body" >
+          <i class="fas fa-bed fa-3x text-primary mb-3"></i>
+          <h4>Kenyamanan?</h4>
+          <p class="card-text fs-5" >Bilhaven menghadirkan kenyamanan dan ketenangan dalam setiap momen menginap Anda.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card h-100" data-aos="fade-up" data-aos-duration="1500">
+        <div class="card-body">
+          <i class="fas fa-bell fa-3x text-success mb-3"></i>
+          <h4>Pelayanan?</h4>
+          <p class="card-text fs-5">Kami memberikan pelayanan terbaik dengan fasilitas modern dan suasana yang elegan.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card h-100" data-aos="fade-up" data-aos-duration="2000">
+        <div class="card-body">
+          <i class="fas fa-mountain fa-3x text-warning mb-3"></i>
+          <h4>Suasana?</h4>
+          <p class="card-text fs-5">Dengan lokasi strategis dan suasana eksklusif, Bilhaven menjadi pilihan tepat untuk istirahat dan relaksasi.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- cek kamar -->
+<div class="container my-5 text-center" id="kmr">
+   <h2 class="fw-bold mb-2">Temukan Kamar Sesuai Kebutuhan Anda<i class="fa-solid fa-hotel text-black fs-3 me-3 ms-1"></i></h2>
+   
+   <hr class="mb-4">
+  <div class="row row-cols-1 row-cols-md-3 g-4">
+    <div class="col" data-aos="zoom-in" data-aos-duration="1000">
+      <div class="card h-100 shadow-sm">
+        <img src="img/95261389e5374350a146c247279c34b7.jpg" class="card-img-top img-fluid" 
+     style="height: 250px; object-fit: cover;"  alt="Kamar Standar">
+        <div class="card-body">
+          <h5 class="card-title fw-bold">Kamar Standar</h5>
+          <p class="text-primary fw-semibold fs-5 mb-2">Rp350.000 / malam</p>
+          <p class="card-text">Kamar sederhana dengan fasilitas dasar seperti tempat tidur nyaman, meja kerja, dan kamar mandi pribadi.</p>
+          <ul class="list-unstyled text-start">
+            <li><i class="fa-solid fa-bed text-primary me-2"></i>Tempat tidur nyaman</li>
+            <li><i class="fa-solid fa-wifi text-primary me-2"></i>Wi-Fi gratis</li>
+            <li><i class="fa-solid fa-shower text-primary me-2"></i>Kamar mandi dalam</li>
+          </ul>
+          <form action="book.html" method="get"><button class="btn btn-outline-primary w-100 mt-2">Pesan Sekarang</button></form>
+        </div>
+      </div>
+    </div>
+    <div class="col" data-aos="zoom-in" data-aos-duration="1000">
+      <div class="card h-100 shadow-sm">
+        <img src="img/Bamboo Beach Hotel.jpeg" class="card-img-top img-fluid" 
+     style="height: 250px; object-fit: cover;"  alt="Kamar Deluxe">
+        <div class="card-body">
+          <h5 class="card-title fw-bold">Kamar Deluxe</h5>
+          <p class="text-primary fw-semibold fs-5 mb-2">Rp550.000 / malam</p>
+          <p class="card-text">Kamar lebih luas dengan desain elegan dan fasilitas tambahan seperti TV layar datar, air panas, dan pemandangan taman atau kota.</p>
+          <ul class="list-unstyled text-start">
+            <li><i class="fa-solid fa-tv text-primary me-2"></i>TV layar datar</li>
+            <li><i class="fa-solid fa-mug-hot text-primary me-2"></i>Air panas & kopi gratis</li>
+            <li><i class="fa-solid fa-city text-primary me-2"></i>Pemandangan pantai</li>
+          </ul>
+          <form action="book.html" method="get"><button class="btn btn-outline-primary w-100 mt-2">Pesan Sekarang</button></form>
+        </div>
+      </div>
+    </div>
+    <div class="col" data-aos="zoom-in" data-aos-duration="1000" >
+      <div class="card h-100 shadow-sm">
+        <img src="img/Budget Hotel Interior Design ideas 07.jpeg" class="card-img-top img-fluid" 
+     style="height: 250px; object-fit: cover;"  alt="Kamar Superior">
+        <div class="card-body">
+          <h5 class="card-title fw-bold">Kamar Superior</h5>
+          <p class="text-primary fw-semibold fs-5 mb-2">Rp750.000 / malam</p>
+          <p class="card-text">Memiliki ukuran lebih besar dari Deluxe, dilengkapi balkon atau jendela besar dengan cahaya alami dan pemandangan taman atau kota.</p>
+          <ul class="list-unstyled text-start">
+            <li><i class="fa-solid fa-sun text-primary me-2"></i>Balkon pribadi</li>
+            <li><i class="fa-solid fa-wind text-primary me-2"></i>AC dan ventilasi alami</li>
+            <li><i class="fa-solid fa-couch text-primary me-2"></i>Area duduk santai</li>
+          </ul>
+          <form action="book.html" method="get"><button class="btn btn-outline-primary w-100 mt-2">Pesan Sekarang</button></form>
+        </div>
+      </div>
+    </div>
+    <div class="col" data-aos="zoom-in" data-aos-duration="1000">
+      <div class="card h-100 shadow-sm">
+        <img src="img/_ (3).jpeg" class="card-img-top img-fluid" 
+     style="height: 250px; object-fit: cover;"  " alt="Kamar Suite">
+        <div class="card-body">
+          <h5 class="card-title fw-bold">Kamar Suite</h5>
+          <p class="text-primary fw-semibold fs-5 mb-2">Rp1.200.000 / malam</p>
+          <p class="card-text">Kamar eksklusif dengan ruang tamu terpisah, fasilitas premium, dan layanan khusus.</p>
+          <ul class="list-unstyled text-start">
+            <li><i class="fa-solid fa-champagne-glasses text-primary me-2"></i>Ruang tamu terpisah</li>
+            <li><i class="fa-solid fa-bath text-primary me-2"></i>Bathtub mewah</li>
+            <li><i class="fa-solid fa-concierge-bell text-primary me-2"></i>Layanan kamar 24 jam</li>
+          </ul>
+          <form action="book.html" method="get"><button class="btn btn-outline-primary w-100 mt-2">Pesan Sekarang</button></form>
+        </div>
+      </div>
+    </div>
+  </div>
+  <h5 class="mt-3">Nikmati Pengalaman Menginap Premium”, “Amankan Kamar Favorit Anda</h5>
+  <form action=""><button class="btn btn-outline-primary w-auto fw-bold mt-2 " data-aos="zoom-out" data-aos-duration="1500">Booking Sekarang!</button></form>
+</div>
+<!-- riview -->
+ <div class="container my-5" id="rvw">
+  <h3 class="text-center fw-bold mb-4">Ulasan Tamu</h3>
+<hr class="mb-2">
+  <div class="mb-4 border-bottom pb-3" data-aos="fade-right" data-aos-duration="1500">
+    <h5 class="mb-1">Mew Gawa</h5>
+    <div class="text-warning mb-1">
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-regular fa-star"></i>
+    </div>
+    <p class="mb-0">Pelayanan ramah dan kamar sangat bersih. Saya merasa nyaman menginap di sini!</p>
+  </div>
+
+  <div class="mb-4 border-bottom pb-3" data-aos="fade-left" data-aos-duration="1500">
+    <h5 class="mb-1">Ohim</h5>
+    <div class="text-warning mb-1">
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-regular fa-star"></i>
+      <i class="fa-regular fa-star"></i>
+    </div>
+    <p class="mb-0">Tempatnya strategis, suasana tenang, dan harga sesuai fasilitas.</p>
+  </div>
+
+  <div class="mb-4 border-bottom pb-3" data-aos="fade-right" data-aos-duration="1500">
+    <h5 class="mb-1">Uchiha Bahlil</h5>
+    <div class="text-warning mb-1">
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+    </div>
+    <p class="mb-0">Pengalaman menginap terbaik! Semua fasilitas berfungsi dengan baik,ehem Nikel.</p>
+  </div>
+</div>
+<!-- footer -->
+<footer class="text-white pt-5" style="background-color: #4a71f3;">
+  <div class="container">
+    <div class="row text-center text-md-start">
+      
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold mb-3">Kontak Kami</h5>
+        <p><i class="fa-solid fa-phone me-2 text-info text-white"></i> (911) 6928-2304</p>
+        <p><i class="fa-solid fa-envelope me-2 text-info text-white"></i> bilhaven@yahoo.com</p>
+        <p><i class="fa-solid fa-location-dot me-2 text-info tex text-white"></i> 
+          Jl.Infinity Castle.No 24,Kepulauan Paradise</p>
+        </div>
+        
+        <div class="col-md-4 mb-4">
+          <h3 class="fw-bold mb-3">
+          <i class="fa-solid fa-hotel text-info me-2 text-white"></i>Bilhaven</h3>
+          <a href="#ld" class="btn btn-outline-light w-auto px-3">Kembali Ke Atas</a>
+          <a href="ulas.html" class="btn btn-outline-light w-auto px-3">Beri Kami Ulasan Dari Anda</a>
+        </div>
+
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold mb-3">Ikuti Kami</h5>
+        <p>Terhubung dengan kami di platform sosial:</p>
+        <div class="mt-3">
+          <h6><a href="#" class="text-white me-3"><i class="fab fa-facebook fa-lg"></i></a>bilhaven ofc</h6>
+          <h6><a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>@bilhaven</h6>
+          <h6><a href="#" class="text-white me-3"><i class="fab fa-twitter fa-lg"></i></a>@acc_bilhaven</h6>
+          <h6><a href="#" class="text-white me-3"><i class="fab fa-youtube fa-lg"></i></a>Bilhaven Official</h6>
+        </div>
+      </div>
+    </div>
+
+    <hr class="border-light">
+
+    <div class="text-center pb-3">
+      <p class="mb-0">&copy; 2025 <strong>Bilhaven</strong> | Semua Hak Dilindungi</p>
+      <small>Dibuat oleh Tim Bilhaven</small>
+    </div>
+  </div>
+</footer>
+<script src="bootstrap/js/bootstrap.bundle.min.js" ></script>
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+</html>

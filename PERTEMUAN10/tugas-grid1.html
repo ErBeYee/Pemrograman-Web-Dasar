@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tugas 10 rebby</title>
+    <style>
+        body,html {
+            background-color: rgb(99, 99, 99);
+        }
+        .container {
+            width: 100%;
+            height: 100vh;
+            border: 4px solid black;
+            box-sizing: 5px;
+            padding: 5px;
+            display: grid;
+            font-size: 20px;
+            grid-template-areas: 
+            "nav header header"
+            "nav article aside"
+            "nav footer footer"
+            ;
+            grid-template-columns: 1fr 4fr 1fr;
+            grid-template-rows: 1fr 4fr 1fr;
+        }
+        header {
+            grid-area: header;
+            padding: 100px 0px;
+            background-color: red;
+            
+        }
+        nav {
+            grid-area: nav;
+            padding: 100px 0px;
+            background-color: rgb(160, 160, 160);
+        }
+        article {
+            grid-area: article;
+            padding: 100px 0px;
+            background-color: rgb(9, 255, 0);
+        }
+        aside {
+            grid-area: aside;
+            padding: 100px 0px;
+            background-color: rgb(137, 218, 255);
+        }
+        footer {
+            grid-area: footer;
+            padding: 100px 0px;
+            background-color: rgb(238, 64, 64);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>Header</header>
+        <article>Article</article>
+        <nav>Nav</nav>
+        <aside>Aside</aside>
+        <footer>Footer</footer>
+    </div>
+</body>
+</html>

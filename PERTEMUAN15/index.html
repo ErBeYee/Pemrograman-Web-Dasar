@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar DOM</title>
+    <script>
+        document.write ('<h2> DOM jawascript</h2>')
+    </script>
+
+</head>
+<body>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Omnis, dolor. Illum voluptatem, velit corporis similique iste asperiores aliquam neque sit quia, obcaecati accusantium iusto suscipit corrupti modi hic, impedit architecto?</p>
+    <p class="paragraf" id="kedua">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Omnis, dolor. Illum voluptatem, velit corporis similique iste asperiores aliquam neque sit quia, obcaecati accusantium iusto suscipit corrupti modi hic, impedit architecto?</p>
+    <p class="paragraf" id="ketiga">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Omnis, dolor. Illum voluptatem, velit corporis similique iste asperiores aliquam neque sit quia, obcaecati accusantium iusto suscipit corrupti modi hic, impedit architecto?</p>
+    
+<script>
+    // akses tag HTML
+    const isi_paragraf = document.getElementsByTagName("p");
+    let paragraf = document.getElementsByClassName('paragraf')
+    let paragraf_kedua = document.getElementById('kedua')
+
+    console.log(paragraf_kedua);
+    console.log(isi_paragraf);
+    console.log(paragraf);
+    
+
+    // manipulasi HTML menggunakan DOM
+    isi_paragraf[0].textContent = 'ini adalah teks manipualasi'
+    paragraf_kedua.style.color = 'blue'
+    paragraf_kedua.style.backgroundColor = 'red'
+
+    paragraf[1].style.fontSize = '30px'
+</script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+!<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Bootstrap</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    
+  </script>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">MyDashboard</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Laporan</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Pengaturan</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="container-fluid">
+  <div class="row">
+    <!-- Sidebar -->
+    <div class="col-md-2 bg-light vh-100 p-3">
+      <h5 class="mb-4">Menu</h5>
+      <ul class="nav flex-column">
+        <li class="nav-item"><a class="nav-link" href="#">📊 Statistik</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">🧾 Data</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">⚙️ Pengaturan</a></li>
+      </ul>
+    </div>
+
+    <!-- Konten Utama -->
+    <div class="col-md-10 p-4">
+      <h3>Selamat Datang di Dashboard</h3>
+      <p>Berikut ringkasan data hari ini:</p>
+
+      <div class="row g-3">
+        <div class="col-md-4">
+          <div class="card text-center shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Total Pengguna</h5>
+              <p class="display-6 text-primary">1,234</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card text-center shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Transaksi</h5>
+              <p class="display-6 text-success">567</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card text-center shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Pendapatan</h5>
+              <p class="display-6 text-warning">Rp 12,3 jt</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-4">
+        <h4>Aktivitas Terbaru</h4>
+        <table class="table table-striped">
+          <thead class="table-dark">
+            <tr>
+              <th>#</th>
+              <th>Nama</th>
+              <th>Kegiatan</th>
+              <th>Tanggal</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>Budi</td><td>Login Sistem</td><td>2025-10-31</td></tr>
+            <tr><td>2</td><td>Dewi</td><td>Menambah Data</td><td>2025-10-31</td></tr>
+            <tr><td>3</td><td>Faiz</td><td>Mengedit Laporan</td><td>2025-10-31</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<canvas id="myChart" width="400" height="150"></canvas>
+
+<script>
+const ctx = document.getElementById('myChart');
+new Chart(ctx, {
+  type: 'bar',
+  data: {
+    labels: ['Jan', 'Feb', 'Mar', 'Apr', 'Mei'],
+    datasets: [{
+      label: 'Pengguna Baru',
+      data: [12, 19, 3, 5, 2],
+      borderWidth: 1
+    }]
+  },
+  options: {
+    scales: { y: { beginAtZero: true } }
+  }
+});
+</script>
+</body>
+</html>
